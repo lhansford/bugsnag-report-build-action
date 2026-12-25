@@ -11,7 +11,7 @@ inputs:
   autoAssignRelease:
     description: 'Whether Bugsnag should auto-assign this release to future error events'
     required: false
-    default: 'true'
+    default: 'false'
   builderName:
     description: 'The name of the person/machine that trigerred this build.'
     required: false

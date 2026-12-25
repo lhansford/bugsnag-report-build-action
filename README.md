@@ -17,7 +17,7 @@ A version string for the build to report. Default: The version in ./package.json
 
 ### `autoAssignRelease`
 
-Whether Bugsnag should auto-assign this release to future error events. Default: `true`.
+Whether Bugsnag should auto-assign this release to future error events. Default: `false`.
 
 ### `builderName`
 
